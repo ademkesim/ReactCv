@@ -1,4 +1,4 @@
-export default {
+const initialState = {
   applies: [],
   departments: [],
   titles: [],
@@ -6,3 +6,5 @@ export default {
   apply: {},
   department:{},
 };
+
+export default initialState;
